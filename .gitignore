@@ -1,0 +1,51 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Go-артефакты, собранный бинарник
+backend/restaurant-stock
+backend/restaurant-stock.exe
+backend/*.exe
+backend/*.out
+backend/*.test
+backend/coverage.out
+backend/coverage.html
+
+# локальные go-файлы
+go.work
+go.work.sum
+
+# IDE, редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ОС
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Логи, временные файлы
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# Вендорные JS
+# backend/public/vendor/
+
+# Docker
+docker-compose.override.yml
